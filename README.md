@@ -165,3 +165,23 @@ Git also records an email address as part of commit author information.
 git config --global user.email "your-email@example.com"
 ```
 
+### 3.1 Git Configuration Levels
+### System level
+```
+git config ---system user.nmae "Your Name"
+```
+### Global Level
+```
+git config --global user.name "Your Name"
+```
+### Local Level
+```
+cd path/to/your/repository
+git config --local user.name "Your Name"
+```
+### Comparison
+| Level | Applies to | Scope |
+|---|---|---|
+| System | All users | Entire computer |
+| Global | One user | All their repositories |
+| Local | One repository | Current repository |
